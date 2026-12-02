@@ -65,6 +65,17 @@ These are the current results after roughly one week on the 3090. The images sho
 
 The recorded loss drops quickly at the beginning, then improves more gradually across roughly 408,000 optimizer steps. I used the loss curve alongside generated samples to follow training progress; the sample timeline shows changes that a single loss value cannot capture.
 
+
+## 🤗 Model Hosting & Downloads
+
+[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-View%20Models-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/meadbee)
+
+The trained model weights, configuration files, technical documentation,
+and inference instructions are hosted on Hugging Face.
+
+**[View and download my published models on Hugging Face](https://huggingface.co/meadbee)**
+
+
 ## What I learned
 
 - **The diffusion training loop:** adding noise at different timesteps and training a UNet to predict it.
