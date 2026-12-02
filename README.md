@@ -1,8 +1,7 @@
 ## Training progress video
 
-<video controls playsinline preload="metadata" width="450" src="https://huggingface.co/meadbee/yshtola-from-scratch-diffusion/resolve/main/assets/training-progress.mp4"></video>
+[Training Progress_maybe.webm](https://github.com/user-attachments/assets/683a1585-4fe9-4195-bf5c-0e578bad9160)
 
-[Download the training progress video](assets/training-progress.mp4).
 
 # Yshtola Diffusion
 
